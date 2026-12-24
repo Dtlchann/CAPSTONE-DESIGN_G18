@@ -1,0 +1,15 @@
+scenario,algorithm,metric,n_valid,n_runs,mean,sd,median
+S08,LHS-SA-NSGA-II,HV,10,10,0.0,0.0,0.0
+S08,LHS-SA-NSGA-II,IGD,0,10,,,
+S08,LHS-SA-NSGA-II,spacing,0,10,,,
+S08,LHS-SA-NSGA-II,generalized_spread,0,10,,,
+S08,LHS-SA-NSGA-II,runtime_s,10,10,31.631970770005136,4.552975154163337,33.10938464998617
+S08,LHS-SA-NSGA-II,feasibility_rate,10,10,0.0,0.0,0.0
+S08,LHS-SA-NSGA-II,pareto_size,10,10,0,0.0,0.0
+S08,LHS-SA-NSGA-II,success,10,10,0,0.0,0.0
+S08,LHS-SA-NSGA-II,first_feasible_evaluation,0,10,,,
+S08,LHS-SA-NSGA-II,unique_chromosomes,10,10,19994.1,1.9119507199599983,19994.0
+S08,LHS-SA-NSGA-II,unique_route_structures,10,10,0,0.0,0.0
+S08,LHS-SA-NSGA-II,min_C,0,10,,,
+S08,LHS-SA-NSGA-II,min_E,0,10,,,
+S08,LHS-SA-NSGA-II,min_T,0,10,,,

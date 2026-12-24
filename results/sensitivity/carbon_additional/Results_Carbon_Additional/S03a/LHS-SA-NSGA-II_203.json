@@ -1,0 +1,89 @@
+{
+  "algorithm": "LHS-SA-NSGA-II",
+  "seed": 203,
+  "config": {
+    "population": 50,
+    "budget": 20000,
+    "crossover": 0.9,
+    "mutation": 0.1,
+    "mutation_step": 0.15,
+    "lhs_fraction": 0.3,
+    "lhs_mode": "selective",
+    "sa_trials": 2,
+    "sa_probability": 0.25,
+    "initial_temperature": 0.03,
+    "final_temperature": 0.001,
+    "cooling_rate": 0.95,
+    "sa_step": 0.15,
+    "max_generations": null,
+    "macro_probability": 0.2,
+    "guided_fraction": 0.4
+  },
+  "scales": [
+    30000000,
+    1000,
+    10
+  ],
+  "evals": 20000,
+  "objective_calls": 18358,
+  "feasible_evals": 0,
+  "runtime_s": 430.78160560003016,
+  "generations": 267,
+  "failures": {
+    "S13": 1273,
+    "DC06": 229,
+    "Objective caps violated": 18358,
+    "DC07": 114,
+    "DC05": 6,
+    "Fleet": 20
+  },
+  "initial_feasible": 0,
+  "initial_unique_objectives": 0,
+  "initial_lhs_count": 15,
+  "unique_objectives": 0,
+  "sa_diagnostics": {
+    "trials": 6629,
+    "accepted": 4909,
+    "unchanged_objectives": 0,
+    "improved_energy": 0,
+    "dominates_current": 0,
+    "infeasible": 6629,
+    "uphill_accepted": 0,
+    "cv_improved": 207,
+    "first_feasible_transition": 0
+  },
+  "initial_guided_count": 20,
+  "success": false,
+  "first_feasible_evaluation": null,
+  "unique_chromosomes": 19997,
+  "unique_route_structures": 0,
+  "facility_attempt_counts": {
+    "none": 95,
+    "DC06": 231,
+    "DC04": 599,
+    "DC02": 101,
+    "DC05": 18384,
+    "DC07": 117,
+    "DC03": 473
+  },
+  "feasible_dc_config_counts": {},
+  "failure_components": {
+    "sole_origin_shortage_kg": 1273,
+    "inbound_shortage_kg": 349,
+    "co2_kg_day": 18358,
+    "SD_fleet": 20
+  },
+  "best_partial_violation": 0.08256151440614187,
+  "best_complete_violation": 0.013667902830546173,
+  "repair_diagnostics": {
+    "decoded_with_adjustments": 11465,
+    "feasible_with_adjustments": 0,
+    "decoded_gene_first": 15514,
+    "decoded_scarcity_fallback": 2844,
+    "both_modes_failed": 1642,
+    "feasible_gene_first": 0,
+    "feasible_scarcity_fallback": 0
+  },
+  "stop_reason": "budget",
+  "pareto": []
+}

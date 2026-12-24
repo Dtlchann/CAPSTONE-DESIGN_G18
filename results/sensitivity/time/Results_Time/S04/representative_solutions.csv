@@ -1,0 +1,1 @@
+selection_scope,run_id,algorithm,seed,solution_id,C,E,T,direct_share,active_dcs,fuel_L,dc_kwh,feasible,LD_vehicles,SD_vehicles,calendar_max_h,cost_facility,cost_dc_handling,cost_transport,cost_refrigeration,cost_spoilage,emission_truck,emission_dc_grid,ideal_distance

@@ -1,0 +1,159 @@
+{
+  "dataset": "../data/Model_Input.xlsx",
+  "output_dir": "../Experiment_Results",
+  "seeds": [
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210
+  ],
+  "config": {
+    "population": 50,
+    "budget": 20000,
+    "crossover": 0.9,
+    "mutation": 0.1,
+    "mutation_step": 0.15,
+    "lhs_fraction": 0.3,
+    "lhs_mode": "selective",
+    "sa_trials": 2,
+    "sa_probability": 0.25,
+    "initial_temperature": 0.03,
+    "final_temperature": 0.001,
+    "cooling_rate": 0.95,
+    "sa_step": 0.15,
+    "max_generations": null,
+    "macro_probability": 0.2,
+    "guided_fraction": 0.4
+  },
+  "sa_scales": [
+    30000000,
+    1000,
+    10
+  ],
+  "sa_scale_note": "Fixed, independently declared numerical scales (VND/day, kg CO2/day, h). Approximate magnitudes, not prior solution objectives. Keep fixed throughout the experiment.",
+  "scenarios": [
+    {
+      "id": "S00",
+      "label": "none 1",
+      "factor": "none",
+      "value": 1,
+      "enabled": true
+    },
+    {
+      "id": "S01",
+      "label": "co2_cap 1100",
+      "factor": "co2_cap",
+      "value": 1100,
+      "enabled": true
+    },
+    {
+      "id": "S02",
+      "label": "co2_cap 1025",
+      "factor": "co2_cap",
+      "value": 1025,
+      "enabled": true
+    },
+    {
+      "id": "S03b",
+      "label": "co2_cap 1015",
+      "factor": "co2_cap",
+      "value": 1015,
+      "enabled": true
+    },
+    {
+      "id": "S03a",
+      "label": "co2_cap 1010",
+      "factor": "co2_cap",
+      "value": 1010,
+      "enabled": true
+    },
+    {
+      "id": "S03",
+      "label": "co2_cap 1000",
+      "factor": "co2_cap",
+      "value": 1000,
+      "enabled": true
+    },
+    {
+      "id": "S04",
+      "label": "delivery_limit 9.5",
+      "factor": "delivery_limit",
+      "value": 9.5,
+      "enabled": true
+    },
+    {
+      "id": "S05",
+      "label": "delivery_limit 11",
+      "factor": "delivery_limit",
+      "value": 11,
+      "enabled": true
+    },
+    {
+      "id": "S06",
+      "label": "demand 0.8",
+      "factor": "demand",
+      "value": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "S07",
+      "label": "demand 1.2",
+      "factor": "demand",
+      "value": 1.2,
+      "enabled": true
+    },
+    {
+      "id": "S08",
+      "label": "max_new_dcs 0",
+      "factor": "max_new_dcs",
+      "value": 0,
+      "enabled": true
+    },
+    {
+      "id": "S09",
+      "label": "max_new_dcs 2",
+      "factor": "max_new_dcs",
+      "value": 2,
+      "enabled": true
+    },
+    {
+      "id": "S13",
+      "label": "rent 0.8",
+      "factor": "rent",
+      "value": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "S14",
+      "label": "rent 1.2",
+      "factor": "rent",
+      "value": 1.2,
+      "enabled": true
+    },
+    {
+      "id": "S15",
+      "label": "alpha 0.005",
+      "factor": "alpha",
+      "value": 0.005,
+      "enabled": true
+    },
+    {
+      "id": "S16",
+      "label": "alpha 0.02",
+      "factor": "alpha",
+      "value": 0.02,
+      "enabled": true
+    }
+  ],
+  "algorithms": [
+    "NSGA-II",
+    "SA-NSGA-II",
+    "LHS-SA-NSGA-II"
+  ]
+}

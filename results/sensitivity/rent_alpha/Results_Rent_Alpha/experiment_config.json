@@ -1,0 +1,96 @@
+{
+  "version": "4.2-reference-algorithms",
+  "wrapper": "Reference_Only_Single_File_v1",
+  "workbook": "Company X_Final_Dataset.xlsx",
+  "sha256": "bc249099e80ddedc75598e6b5b207393dcb96c46d966697576bcf0b4da325142",
+  "config": {
+    "population": 50,
+    "budget": 20000,
+    "crossover": 0.9,
+    "mutation": 0.1,
+    "mutation_step": 0.15,
+    "lhs_fraction": 0.3,
+    "lhs_mode": "selective",
+    "sa_trials": 2,
+    "sa_probability": 0.25,
+    "initial_temperature": 0.03,
+    "final_temperature": 0.001,
+    "cooling_rate": 0.95,
+    "sa_step": 0.15,
+    "max_generations": null,
+    "macro_probability": 0.2,
+    "guided_fraction": 0.4
+  },
+  "seeds": [
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210
+  ],
+  "algorithms": [
+    "LHS-SA-NSGA-II"
+  ],
+  "algorithm_by_scenario": {
+    "S13": [
+      "LHS-SA-NSGA-II"
+    ],
+    "S14": [
+      "LHS-SA-NSGA-II"
+    ],
+    "S15": [
+      "LHS-SA-NSGA-II"
+    ],
+    "S16": [
+      "LHS-SA-NSGA-II"
+    ]
+  },
+  "model_sha256": "4072d68e00f6070d30649adc2ab2765fedb034bb9fe5dac1f65a1be999ec5801",
+  "runner_sha256": "4072d68e00f6070d30649adc2ab2765fedb034bb9fe5dac1f65a1be999ec5801",
+  "SA_scales": [
+    30000000,
+    1000,
+    10
+  ],
+  "SA_scale_note": "Fixed, independently declared numerical scales (VND/day, kg CO2/day, h). Approximate magnitudes, not prior solution objectives. Keep fixed throughout the experiment.",
+  "comparison_mode": "equal_candidate_attempts",
+  "calibration": false,
+  "plots_enabled": true,
+  "strict_clock": true,
+  "initialization": "Independent geometry-guided subset shared across methods; selective LHS only in hybrid.",
+  "scenarios": [
+    [
+      "S13",
+      "rent",
+      0.8
+    ],
+    [
+      "S14",
+      "rent",
+      1.2
+    ],
+    [
+      "S15",
+      "alpha",
+      0.005
+    ],
+    [
+      "S16",
+      "alpha",
+      0.02
+    ]
+  ],
+  "scenario_labels": {
+    "S13": "DC rental cost -20%",
+    "S14": "DC rental cost +20%",
+    "S15": "Spoilage alpha -50%",
+    "S16": "Spoilage alpha +100%"
+  },
+  "selection": "Sensitivity summary: one feasible solution per successful run, minimizing mean(C/scaleC,E/scaleE,T/scaleT) within that run's archive. M5: separate within-scenario fuzzy recommendation.",
+  "reused_s00": false
+}

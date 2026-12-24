@@ -1,0 +1,25 @@
+{
+  "source": "Sun, Li & Chen (2025), DOI 10.1007/s40747-025-02021-5, Eqs. 46–49",
+  "scope": "unique pooled non-dominated objective tuples from LHS-SA-NSGA-II only",
+  "normalization_min": [
+    30510279.23,
+    1008.567828,
+    9.640972
+  ],
+  "normalization_max": [
+    31118110.09,
+    1022.527677,
+    10.60275
+  ],
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "constant_objective_rule": "membership 1 for all alternatives",
+  "tie_rule": "equal score within 1e-12: smaller C then E then T then seed then solution_id",
+  "tied_pareto_ids": [
+    "P03"
+  ],
+  "limitation": "relative satisfaction on empirical front, not probability, measured satisfaction or global optimum"
+}

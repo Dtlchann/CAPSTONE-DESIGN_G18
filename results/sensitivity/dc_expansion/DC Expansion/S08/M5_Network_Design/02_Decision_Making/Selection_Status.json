@@ -1,0 +1,5 @@
+{
+  "status": "no feasible solution found within evaluation budget",
+  "scenario": "S08",
+  "algorithm": "LHS-SA-NSGA-II"
+}

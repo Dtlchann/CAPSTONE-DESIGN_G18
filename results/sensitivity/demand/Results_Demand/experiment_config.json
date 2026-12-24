@@ -1,0 +1,78 @@
+{
+  "version": "4.2-reference-algorithms",
+  "wrapper": "Reference_Only_Single_File_v1",
+  "workbook": "Company X_Final_Dataset.xlsx",
+  "sha256": "bc249099e80ddedc75598e6b5b207393dcb96c46d966697576bcf0b4da325142",
+  "config": {
+    "population": 50,
+    "budget": 20000,
+    "crossover": 0.9,
+    "mutation": 0.1,
+    "mutation_step": 0.15,
+    "lhs_fraction": 0.3,
+    "lhs_mode": "selective",
+    "sa_trials": 2,
+    "sa_probability": 0.25,
+    "initial_temperature": 0.03,
+    "final_temperature": 0.001,
+    "cooling_rate": 0.95,
+    "sa_step": 0.15,
+    "max_generations": null,
+    "macro_probability": 0.2,
+    "guided_fraction": 0.4
+  },
+  "seeds": [
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210
+  ],
+  "algorithms": [
+    "LHS-SA-NSGA-II"
+  ],
+  "algorithm_by_scenario": {
+    "S06": [
+      "LHS-SA-NSGA-II"
+    ],
+    "S07": [
+      "LHS-SA-NSGA-II"
+    ]
+  },
+  "model_sha256": "9ebb866efd3c09759ea5973d3b12224290d72dc19cbbf6d96b607c95a0f96c14",
+  "runner_sha256": "9ebb866efd3c09759ea5973d3b12224290d72dc19cbbf6d96b607c95a0f96c14",
+  "SA_scales": [
+    30000000,
+    1000,
+    10
+  ],
+  "SA_scale_note": "Fixed, independently declared numerical scales (VND/day, kg CO2/day, h). Approximate magnitudes, not prior solution objectives. Keep fixed throughout the experiment.",
+  "comparison_mode": "equal_candidate_attempts",
+  "calibration": false,
+  "plots_enabled": true,
+  "strict_clock": true,
+  "initialization": "Independent geometry-guided subset shared across methods; selective LHS only in hybrid.",
+  "scenarios": [
+    [
+      "S06",
+      "demand",
+      0.8
+    ],
+    [
+      "S07",
+      "demand",
+      1.2
+    ]
+  ],
+  "scenario_labels": {
+    "S06": "Demand -20%",
+    "S07": "Demand +20%"
+  },
+  "selection": "Sensitivity summary: one feasible solution per successful run, minimizing mean(C/scaleC,E/scaleE,T/scaleT) within that run's archive. M5: separate within-scenario fuzzy recommendation.",
+  "reused_s00": false
+}

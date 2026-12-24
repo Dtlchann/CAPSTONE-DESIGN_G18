@@ -1,0 +1,10 @@
+{
+  "all_hybrid_archives_replayed": 10,
+  "matching_objective_tuples": 10,
+  "matching_decoded_plans": 10,
+  "successful_runs": 10,
+  "total_runs": 10,
+  "pooled_unique_non_dominated": 1,
+  "optimization_evaluations_added": 0,
+  "workbook_sha256": "bc249099e80ddedc75598e6b5b207393dcb96c46d966697576bcf0b4da325142"
+}

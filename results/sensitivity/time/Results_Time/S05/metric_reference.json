@@ -1,0 +1,25 @@
+{
+  "reference_type": "empirical pooled nondominated front",
+  "normalization_min": [
+    30510279.23,
+    1008.567828,
+    9.640972
+  ],
+  "normalization_max": [
+    31209149.66,
+    1034.563868,
+    10.60275
+  ],
+  "normalization_range": [
+    698870.4299999997,
+    25.996039999999994,
+    0.9617780000000007
+  ],
+  "hypervolume_reference_normalized": [
+    1.1,
+    1.1,
+    1.1
+  ],
+  "reference_points": 5,
+  "warning": "Metrics compare runs within this scenario only; bounds/reference depend on observed results; empty archives are failed searches, not proof of mathematical infeasibility."
+}

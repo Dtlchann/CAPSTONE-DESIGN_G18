@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "scenarios": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "represented_runs": 30,
+  "new_runs": 30
+}

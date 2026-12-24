@@ -1,0 +1,84 @@
+{
+  "algorithm": "LHS-SA-NSGA-II",
+  "seed": 201,
+  "config": {
+    "population": 50,
+    "budget": 20000,
+    "crossover": 0.9,
+    "mutation": 0.1,
+    "mutation_step": 0.15,
+    "lhs_fraction": 0.3,
+    "lhs_mode": "selective",
+    "sa_trials": 2,
+    "sa_probability": 0.25,
+    "initial_temperature": 0.03,
+    "final_temperature": 0.001,
+    "cooling_rate": 0.95,
+    "sa_step": 0.15,
+    "max_generations": null,
+    "macro_probability": 0.2,
+    "guided_fraction": 0.4
+  },
+  "scales": [
+    30000000,
+    1000,
+    10
+  ],
+  "evals": 20000,
+  "objective_calls": 0,
+  "feasible_evals": 0,
+  "runtime_s": 137.67914969997946,
+  "generations": 267,
+  "failures": {
+    "S13": 19592,
+    "DC06": 175,
+    "DC07": 233
+  },
+  "initial_feasible": 0,
+  "initial_unique_objectives": 0,
+  "initial_lhs_count": 15,
+  "unique_objectives": 0,
+  "sa_diagnostics": {
+    "trials": 6635,
+    "accepted": 6454,
+    "unchanged_objectives": 0,
+    "improved_energy": 0,
+    "dominates_current": 0,
+    "infeasible": 6635,
+    "uphill_accepted": 0,
+    "cv_improved": 6,
+    "first_feasible_transition": 0
+  },
+  "initial_guided_count": 20,
+  "success": false,
+  "first_feasible_evaluation": null,
+  "unique_chromosomes": 19996,
+  "unique_route_structures": 0,
+  "facility_attempt_counts": {
+    "none": 83,
+    "DC06": 181,
+    "DC04": 278,
+    "DC05": 18610,
+    "DC02": 309,
+    "DC07": 245,
+    "DC03": 294
+  },
+  "feasible_dc_config_counts": {},
+  "failure_components": {
+    "sole_origin_shortage_kg": 19592,
+    "inbound_shortage_kg": 408
+  },
+  "best_partial_violation": 0.03188922713081651,
+  "best_complete_violation": null,
+  "repair_diagnostics": {
+    "decoded_with_adjustments": 0,
+    "feasible_with_adjustments": 0,
+    "decoded_gene_first": 0,
+    "decoded_scarcity_fallback": 0,
+    "both_modes_failed": 20000,
+    "feasible_gene_first": 0,
+    "feasible_scarcity_fallback": 0
+  },
+  "stop_reason": "budget",
+  "pareto": []
+}

@@ -1,0 +1,41 @@
+{
+  "scenario": "S08",
+  "factor": "max_new_dcs",
+  "multiplier": 0,
+  "controls": {
+    "days_per_month": 30.0,
+    "fx_vnd_usd": 26000.0,
+    "diesel_price": 23805.0,
+    "elec_price": 2159.9037,
+    "grid_ef": 0.6187,
+    "diesel_ef": 2.676492,
+    "alpha": 0.01,
+    "price_M": 22000.0,
+    "dir_handling": 300.0,
+    "co2_cap": 2000.0,
+    "max_h": 10.0,
+    "service_h": 0.33,
+    "loading_h": 0.25,
+    "inbound_unload_h": 0.33,
+    "drive_cap": 10.0,
+    "duty_cap": 12.0,
+    "rest_interval": 4.0,
+    "rest_allowance": 0.5,
+    "diesel_ef_tj": 74100.0,
+    "diesel_density": 0.84,
+    "diesel_lhv": 43.0,
+    "max_new_dcs": 0,
+    "strict_clock": true
+  },
+  "modeled_demand_kg_day": 12614.0,
+  "co2_cap_kg_day": 2000.0,
+  "daily_rent_vnd": {
+    "DC01": 5200000.0,
+    "DC02": 476666.6666666667,
+    "DC03": 433333.3333333333,
+    "DC04": 433333.3333333333,
+    "DC05": 433333.3333333333,
+    "DC06": 433333.3333333333,
+    "DC07": 433333.3333333333
+  }
+}
